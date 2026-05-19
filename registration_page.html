@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The Fight Club - Register</title>
+    <script src="JS.js"></script>
+    <link href="style.css" type="text/css" rel="stylesheet"/>
+</head>
+<body>
+    <div id="header">
+        <h1>Event Registration</h1>
+    </div>
+    
+    <div id="nav">
+        <a href="index.html">Home</a>  
+        <a href="sessions.html">Sessions</a>  
+        <a href="registration_page.html">Register</a>  
+        <a href="Contact_page.html">Contact Us</a>
+    </div>
+
+    <div class="section">
+        <form onsubmit="return validateRegister()">
+            <fieldset>
+                <legend>Registration Form</legend>
+                <br/>
+                
+                <label for="fullName">Full Name:</label><br/>
+                <input type="text" id="fullName" name="fullName"><br/><br/>
+                
+                <label for="studentId">Student ID:</label><br/>
+                <input type="text" id="studentId" name="studentId"><br/><br/>
+
+                <label for="email">Email Address:</label><br/>
+                <input type="text" id="email" name="email"><br/><br/>
+
+                <label for="event">Select Event:</label><br/>
+                <select id="event" name="event">
+                    <option value="">-- Choose a Session --</option>
+                    <option value="advanced">Advanced Muay Thai</option>
+                    <option value="foundational">Foundational Muay Thai</option>
+                    <option value="sparring">Open Sparring</option>
+                </select><br/><br/>
+
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </fieldset>
+        </form>
+    </div>
+</body>
+</html>
